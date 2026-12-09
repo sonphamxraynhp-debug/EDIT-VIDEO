@@ -65,7 +65,7 @@ Cùng xem bạn đang có mấy dấu hiệu nhé! 👇
 - Ai cũng phải đạt được phần lớn các ý. Tránh ý chỉ một số người có (có xe, có nhà riêng, con học giỏi, đi du lịch nước ngoài), vì người không có sẽ thấy tủi.
 
 **Đoạn kết**
-- 2–3 câu, ấm áp, không lên giọng dạy đời.
+- 2–3 câu, mỗi câu tối đa khoảng 20 chữ, ấm áp, không lên giọng dạy đời.
 - Câu đầu nên chạm nỗi sợ mất mát: "Đừng đợi đến khi mất đi mới nhận ra…", "Có những điều chỉ khi không còn, ta mới thấy quý…".
 - Câu sau là thông điệp gọn, dễ trích dẫn: "Biết đủ, biết ơn và sống tử tế, đã là một đời đáng quý rồi."
 
@@ -78,7 +78,7 @@ Cùng xem bạn đang có mấy dấu hiệu nhé! 👇
 - 5–8 hashtag, viết liền không dấu, mỗi từ viết hoa chữ cái đầu, đặt ở dòng cuối cùng.
 - **Không dòng nào trong bài được bắt đầu bằng ký tự `#`.** Mở dòng hashtag bằng một emoji (🌿, 🍀, ✨…), và đánh số các ý bằng emoji số, không dùng "#1.". Người dùng muốn bài sạch, không có dòng nào trông như tiêu đề markdown.
 - Kho hashtag: #DaoLySong #SongBietOn #BietDu #HanhPhucGianDi #GiaTriCuocSong #SongTuTe #ThongDiepCuocSong #PhucDuc #GiaDinhLaSoMot #TinhThan #TruongThanh #NguoiPhuNu #BinhAn #LoiHayYDep
-- Chọn 1–2 hashtag chung (#DaoLySong, #SongBietOn), cộng 3–5 hashtag sát chủ đề. Nếu người dùng có hashtag thương hiệu riêng, đặt hashtag đó lên đầu. **Không dùng hashtag thương hiệu của trang khác** (vd #gocrehanhphuc).
+- Chọn 1–2 hashtag chung (#DaoLySong, #SongBietOn), cộng 3–5 hashtag sát chủ đề. Được tạo thêm 1–2 hashtag ngoài kho nếu khớp chủ đề hơn (vd #BietOnChaMe, #TinhBan). Nếu người dùng có hashtag thương hiệu riêng, đặt hashtag đó lên đầu. **Không dùng hashtag thương hiệu của trang khác** (vd #gocrehanhphuc).
 
 ## Giọng văn
 

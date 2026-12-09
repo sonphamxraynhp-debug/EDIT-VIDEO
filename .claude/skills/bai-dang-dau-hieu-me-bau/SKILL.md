@@ -66,7 +66,7 @@ Cùng xem chị có mấy dấu hiệu nhé! 👇
 - Mẹ nào cũng phải tự đánh dấu được phần lớn các ý. Tránh ý chỉ một số người có (chồng giàu, sinh con trai, nhà có điều kiện, được nghỉ làm cả thai kỳ). Với chuyện chồng và gia đình, viết sao cho mẹ đơn thân hoặc xa chồng không thấy tủi; hoặc chọn chủ đề "chồng bạn" rõ ràng cho bài đó.
 
 **Đoạn kết**
-- 2–3 câu trấn an, ghi nhận sự vất vả của mẹ, không dạy đời.
+- 2–3 câu trấn an, mỗi câu tối đa khoảng 20 chữ, ghi nhận sự vất vả của mẹ, không dạy đời.
 - Vd: "Làm mẹ chưa bao giờ là chuyện hoàn hảo. Chỉ cần chị thương con bằng cả trái tim, con đã có một người mẹ tuyệt vời rồi."
 - Câu đồng hành (không bắt buộc, tối đa một câu, không bán hàng, không giá): "Phòng khám Bác sĩ Phạm Sơn luôn ở đây, đồng hành cùng chị qua từng mốc thai kỳ."
 
@@ -78,6 +78,7 @@ Cùng xem chị có mấy dấu hiệu nhé! 👇
 - 6–9 hashtag, viết liền không dấu, mỗi từ viết hoa chữ cái đầu, đặt ở dòng cuối cùng.
 - **Không dòng nào trong bài được bắt đầu bằng ký tự `#`.** Mở dòng hashtag bằng một emoji (🌿, 🤍, ✨…), và đánh số các ý bằng emoji số, không dùng "#1.". Người dùng muốn bài sạch, không có dòng nào trông như tiêu đề markdown.
 - Khi đăng Fanpage phòng khám, đặt **#PhongKhamBacSiPhamSon** đầu tiên.
+- Được tạo thêm 1–2 hashtag ngoài kho nếu khớp chủ đề hơn (vd #OngBaChoChau), miễn không gợi giới tính hay nội dung y khoa.
 - Kho hashtag: #MeBau #MangThai #HanhTrinhLamMe #ThaiKy #LamMe #YeuThuongCon #BoBau #ChongThuongVo #GiaDinhNho #MeVaBe #KhoaiChau #HungYen
 
 ## Xưng hô và giọng văn
